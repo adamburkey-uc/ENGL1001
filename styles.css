@@ -75,3 +75,12 @@ input[type=range] {
 #textInput {
 	width: 100%;
 }
+
+#submitButton {
+  background-color: #2e7d32;  
+  color: #ffffff;             
+  border: none;               
+  padding: 8px 16px;         
+  border-radius: 4px;        
+  cursor: pointer;           
+}
