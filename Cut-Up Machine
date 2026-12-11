@@ -1,0 +1,87 @@
+<!-- Inspired by Daniel Shiffman
+GIT: https://github.com/shiffman/A2Z-F17/tree/master/week1-strings/10_cut_up_machine
+Site: https://shiffman.github.io/A2Z-F17/week1-strings/10_cut_up_machine/ -->
+
+<!-- Secret Quote: "i82qb4ip"-Dug -->
+
+
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+
+	<title>Cut Up Machine</title>
+	<meta name="description" content="Cut Up Machine for William Burroughs">
+
+	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico"/>
+
+	<!-- My Styles -->
+	<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+	<h1>Cut-up Machine</h1>
+
+	<p>
+		This page takes inspiration from William Burroughs's
+		<a href="http://www.writing.upenn.edu/~afilreis/88v/burroughs-cutup.html">Cut Up Method</a>.
+		It rewrites the text in a random order using a percentage of the original words.
+	</p>
+
+	<button id="sampleButton">Use Sample Text</button>
+
+	<br/> <br/>
+
+	<textarea autofocus id="textInput" name="input" rows="10" placeholder="Enter Text Here"></textarea>
+
+	<p>
+		<em>Approximate</em> Percentage of words to keep:
+		<br/>
+		<input id="percentSlider" name="percent" type="range" min="1" max="100" value="100"/>
+		<input id="percentNumber" name="percent" type="number" min="1" max="100" value="100"/>%
+	</p>
+
+
+	<button id="submitButton">Submit</button>
+
+	<button id="clearInputButton">Clear Input</button>
+
+	<hr/>
+
+	<button id="clearOutputButton">Clear Output</button>
+
+	<!-- Used to display errors - Initially hidden -->
+	<div id="outputError" style="display: none;">
+		<br/>
+		Error: Input or Percentage too small to output cutup text.
+	</div>
+
+	<div id="outputDiv"></div>
+
+
+	<!-- jQuery -->
+	<script
+		src="https://code.jquery.com/jquery-3.4.0.min.js"
+		integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+		crossorigin="anonymous">
+	</script>
+
+	<!-- jQuery - local fallback if CDN fails -->
+	<script>
+		if (!window.jQuery) {
+			console.log("jQuery CDN FAILED");
+			document.write('<script src="libraries/jquery.min.js"><//script>');
+		}
+	</script>
+
+	<!-- Clipboard.JS -->
+	<script
+		src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.4/clipboard.min.js"
+		integrity="sha384-8CYhPwYlLELodlcQV713V9ZikA3DlCVaXFDpjHfP8Z36gpddf/Vrt47XmKDsCttu"
+		crossorigin="anonymous">
+	</script>
+
+	<!-- My javascript -->
+	<script src="cutup.js"></script>
+</body>
+
+</html>
