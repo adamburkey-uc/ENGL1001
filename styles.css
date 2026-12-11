@@ -1,0 +1,77 @@
+/* Make pages look better in general while being accessible */
+body {
+	background: #EEEEEE;
+	color: #444444;
+	font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+	font-size: large;
+	line-height: 1.5;
+	margin: 20px 5px;
+	/* max-width: 720px; */
+	padding: 0 10px
+}
+
+/* Make buttons bigger and more noticeable, thus easier to click. */
+button, input[type=button] {
+	background-color: #E7E7E7;
+	font-size: 1em;
+	font-weight: bold;
+	margin-right: 15px;
+	padding: 10px;
+	text-align: center;
+}
+
+h1, h2 {
+	line-height: 1.2;
+}
+
+/* Style Sliders */
+input[type=range] {
+	background: #4F4F4F;
+	vertical-align: middle;
+	-moz-appearance: none;
+	-webkit-appearance: none;
+}
+
+/* Style "Copy to clipboard" button */
+.btnClipboard {
+	background-color: #008A00;
+	color: white;
+}
+
+.cutupTextAreas {
+	/* Using background-color of disabled textarea, ClipboardJS can't copy disabled */
+	background-color: #ebebe4;
+	font-family: inherit;
+	font-size: inherit;
+	margin-top: 10px;
+	overflow: auto;
+	width: 99%;
+}
+
+/* Style cut up text output */
+.output {
+	border: 1px solid black;
+	margin-top: 10px;
+	padding: 10px;
+}
+
+/* Style #clearButtons */
+#clearInputButton,#clearOutputButton {
+	background-color: #DD0000;
+	color: white;
+}
+
+#outputError {
+	color: red;
+	font-weight: bold;
+}
+
+/* Style #percentNumber box to be thinner */
+#percentNumber {
+	width: 3em;
+}
+
+/* Make input textarea be as wide as possible */
+#textInput {
+	width: 100%;
+}
