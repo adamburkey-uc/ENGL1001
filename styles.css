@@ -37,7 +37,9 @@ input[type=range] {
 	background-color: #2e7d32;
 	color: white;
 }
-
+.btnClipboard:hover {
+	background-color: #43a047;
+}
 
 
 .cutupTextAreas {
