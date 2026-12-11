@@ -76,19 +76,12 @@ input[type=range] {
 	width: 100%;
 }
 
-button {
-  padding: 10px 18px;
-  font-size: 16px;
-  min-width: 130px;      
-  border-radius: 4px;
-  cursor: pointer;
-}
+ 
 
 /* Keeps your custom green color only on the Submit button */
 #submitButton {
   background-color: #2e7d32;
   color: #ffffff;
-  border: none;
 }
 
 #submitButton:hover {
