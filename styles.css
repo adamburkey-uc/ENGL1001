@@ -34,9 +34,11 @@ input[type=range] {
 
 /* Style "Copy to clipboard" button */
 .btnClipboard {
-	background-color: #008A00;
+	background-color: #2e7d32;
 	color: white;
 }
+
+
 
 .cutupTextAreas {
 	/* Using background-color of disabled textarea, ClipboardJS can't copy disabled */
