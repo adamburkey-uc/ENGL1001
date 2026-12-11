@@ -61,6 +61,10 @@ input[type=range] {
 	color: white;
 }
 
+#clearInputbutton, #clearOutputButton:hover {
+  background-color: #FF1A1A;
+}
+
 #outputError {
 	color: red;
 	font-weight: bold;
