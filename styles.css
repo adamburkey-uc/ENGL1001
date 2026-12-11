@@ -85,5 +85,5 @@ input[type=range] {
   cursor: pointer;           
 }
 #submitButton:hover {
-  background-color: #43a047; /* Darker shade when hovering over the button */
+  background-color: #43a047;
 }
