@@ -61,7 +61,7 @@ input[type=range] {
 	color: white;
 }
 
-#clearInputbutton,#clearOutputButton:hover {
+#clearInputbutton:hover,#clearOutputbutton:hover {
   background-color: #FF1A1A;
 }
 
