@@ -20,7 +20,22 @@ button, input[type=button] {
 	text-align: center;
 }
 
-h1, h2 {
+h1 {
+	background-color: #222222;
+	color: #ffffff;
+	display: inline-block;
+	font-family: "Courier New", Courier, monospace;
+	font-size: 2.2em;
+	letter-spacing: 2px;
+	line-height: 1.2;
+	margin-bottom: 15px;
+	padding: 10px 20px;
+	text-transform: uppercase;
+	transform: rotate(-1deg);
+	box-shadow: 4px 4px 0px #2e7d32;
+}
+
+h2 {
 	line-height: 1.2;
 }
 
